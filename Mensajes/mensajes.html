@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensajes - CesConect</title>
+    <link rel="stylesheet" href="./styles/mensajes.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-img">C</div>
+                <h1>CesConect</h1>
+            </div>
+            <ul class="nav-menu">
+                <button onclick="location.href='../index.html'">Inicio</button>
+                <button onclick="location.href='../Perfil/perfil.html'">Perfil</button>
+                <button onclick="location.href='../Mensajes/mensajes.html'">Mensajes</button>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <h2>Mensajes</h2>
+                <input type="text" class="search-box" placeholder="Buscar contactos...">
+            </div>
+            
+            <div class="contact-list">
+                <ul>
+                    <li class="contact-item active" data-contact="carlos">
+                        <div class="contact-avatar" style="background-image: url('data:image/svg+xml,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 48 48&quot;><defs><linearGradient id=&quot;grad1&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;100%&quot; y2=&quot;100%&quot;><stop offset=&quot;0%&quot; style=&quot;stop-color:%23667eea&quot;/><stop offset=&quot;100%&quot; style=&quot;stop-color:%23764ba2&quot;/></linearGradient></defs><circle cx=&quot;24&quot; cy=&quot;24&quot; r=&quot;24&quot; fill=&quot;url(%23grad1)&quot;/><text x=&quot;24&quot; y=&quot;30&quot; text-anchor=&quot;middle&quot; fill=&quot;white&quot; font-size=&quot;14&quot; font-weight=&quot;600&quot; font-family=&quot;system-ui&quot;>CS</text></svg>')"></div>
+                        <div class="contact-info">
+                            <div class="contact-name">Carlos de los Santos</div>
+                            <div class="contact-last-message">¿Qué has estado haciendo últimamente?</div>
+                        </div>
+                        <div class="contact-time">10:02</div>
+                    </li>
+                    
+                    <li class="contact-item" data-contact="hugo">
+                        <div class="contact-avatar" style="background-image: url('data:image/svg+xml,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 48 48&quot;><defs><linearGradient id=&quot;grad2&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;100%&quot; y2=&quot;100%&quot;><stop offset=&quot;0%&quot; style=&quot;stop-color:%2310b981&quot;/><stop offset=&quot;100%&quot; style=&quot;stop-color:%23059669&quot;/></linearGradient></defs><circle cx=&quot;24&quot; cy=&quot;24&quot; r=&quot;24&quot; fill=&quot;url(%23grad2)&quot;/><text x=&quot;24&quot; y=&quot;30&quot; text-anchor=&quot;middle&quot; fill=&quot;white&quot; font-size=&quot;14&quot; font-weight=&quot;600&quot; font-family=&quot;system-ui&quot;>HL</text></svg>')"></div>
+                        <div class="contact-info">
+                            <div class="contact-name">Hugo Lucio</div>
+                            <div class="contact-last-message">Perfecto, nos vemos entonces</div>
+                        </div>
+                        <div class="contact-time">Ayer</div>
+                        <div class="unread-badge">2</div>
+                    </li>
+                    
+                    <li class="contact-item" data-contact="tony">
+                        <div class="contact-avatar" style="background-image: url('data:image/svg+xml,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 48 48&quot;><defs><linearGradient id=&quot;grad3&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;100%&quot; y2=&quot;100%&quot;><stop offset=&quot;0%&quot; style=&quot;stop-color:%23f59e0b&quot;/><stop offset=&quot;100%&quot; style=&quot;stop-color:%23d97706&quot;/></linearGradient></defs><circle cx=&quot;24&quot; cy=&quot;24&quot; r=&quot;24&quot; fill=&quot;url(%23grad3)&quot;/><text x=&quot;24&quot; y=&quot;30&quot; text-anchor=&quot;middle&quot; fill=&quot;white&quot; font-size=&quot;14&quot; font-weight=&quot;600&quot; font-family=&quot;system-ui&quot;>TH</text></svg>')"></div>
+                        <div class="contact-info">
+                            <div class="contact-name">Tony Huerta</div>
+                            <div class="contact-last-message">¡Gracias por tu ayuda!</div>
+                        </div>
+                        <div class="contact-time">Mar</div>
+                    </li>
+                    
+                    <li class="contact-item" data-contact="wellington">
+                        <div class="contact-avatar" style="background-image: url('data:image/svg+xml,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 48 48&quot;><defs><linearGradient id=&quot;grad4&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;100%&quot; y2=&quot;100%&quot;><stop offset=&quot;0%&quot; style=&quot;stop-color:%23ef4444&quot;/><stop offset=&quot;100%&quot; style=&quot;stop-color:%23dc2626&quot;/></linearGradient></defs><circle cx=&quot;24&quot; cy=&quot;24&quot; r=&quot;24&quot; fill=&quot;url(%23grad4)&quot;/><text x=&quot;24&quot; y=&quot;30&quot; text-anchor=&quot;middle&quot; fill=&quot;white&quot; font-size=&quot;14&quot; font-weight=&quot;600&quot; font-family=&quot;system-ui&quot;>WA</text></svg>')"></div>
+                        <div class="contact-info">
+                            <div class="contact-name">Wellington Álvarez</div>
+                            <div class="contact-last-message">El proyecto está avanzando bien</div>
+                        </div>
+                        <div class="contact-time">Lun</div>
+                        <div class="unread-badge">1</div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="chat-window">
+            <div class="chat-header">
+                <div class="chat-user-info">
+                    <div class="contact-avatar" id="chatHeaderAvatar" style="background-image: url('data:image/svg+xml,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 48 48&quot;><defs><linearGradient id=&quot;grad1&quot; x1=&quot;0%&quot; y1=&quot;0%&quot; x2=&quot;100%&quot; y2=&quot;100%&quot;><stop offset=&quot;0%&quot; style=&quot;stop-color:%23667eea&quot;/><stop offset=&quot;100%&quot; style=&quot;stop-color:%23764ba2&quot;/></linearGradient></defs><circle cx=&quot;24&quot; cy=&quot;24&quot; r=&quot;24&quot; fill=&quot;url(%23grad1)&quot;/><text x=&quot;24&quot; y=&quot;30&quot; text-anchor=&quot;middle&quot; fill=&quot;white&quot; font-size=&quot;14&quot; font-weight=&quot;600&quot; font-family=&quot;system-ui&quot;>CS</text></svg>')"></div>
+                    <div>
+                        <div class="chat-user-name">Carlos de los Santos</div>
+                        <div class="chat-status">En línea</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="messages" id="messagesContainer">
+                <div class="message received">
+                    <div class="message-bubble">
+                        <p>Hola, ¿cómo estás?</p>
+                    </div>
+                    <span class="timestamp">10:00 AM</span>
+                </div>
+                
+                <div class="message sent">
+                    <div class="message-bubble">
+                        <p>¡Hola! Estoy bien, gracias. ¿Y tú?</p>
+                    </div>
+                    <span class="timestamp">10:01 AM</span>
+                </div>
+                
+                <div class="message received">
+                    <div class="message-bubble">
+                        <p>También estoy bien. ¿Qué has estado haciendo últimamente?</p>
+                    </div>
+                    <span class="timestamp">10:02 AM</span>
+                </div>
+
+                <div class="message sent">
+                    <div class="message-bubble">
+                        <p>He estado trabajando en algunos proyectos interesantes. ¡Te contaré más detalles pronto!</p>
+                    </div>
+                    <span class="timestamp">10:03 AM</span>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <input type="text" id="messageInput" placeholder="Escribe un mensaje...">
+                <button class="send-button" id="sendButton">➤</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ============================================
+        // REFERENCIAS A ELEMENTOS DEL DOM
+        // ============================================
+        
+        // Obtenemos referencias a los elementos HTML que vamos a usar
+        const messageInput = document.getElementById('messageInput'); // Campo de texto para escribir mensajes
+        const sendButton = document.getElementById('sendButton'); // Botón para enviar mensajes
+        const messagesContainer = document.getElementById('messagesContainer'); // Contenedor donde van todos los mensajes
+        const contactItems = document.querySelectorAll('.contact-item'); // Todos los contactos de la lista
+        const searchBox = document.querySelector('.search-box'); // Campo de búsqueda de contactos
+        const chatHeaderAvatar = document.getElementById('chatHeaderAvatar'); // Avatar en el header del chat
+        
+        // ============================================
+        // DATOS DE EJEMPLO PARA DIFERENTES CONTACTOS
+        // ============================================
+        
+        // Objeto que contiene toda la información de cada contacto y sus conversaciones
+        const chatData = {
+            // Datos del primer contacto (Carlos)
+            carlos: {
+                name: "Carlos de los Santos", // Nome completo del contacto
+                avatar: "CS", // Iniciales para mostrar en el avatar
+                status: "En línea", // Estado del usuario (En línea/Desconectado)
+                avatarImage: "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><defs><linearGradient id=\"grad1\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" style=\"stop-color:%23667eea\"/><stop offset=\"100%\" style=\"stop-color:%23764ba2\"/></linearGradient></defs><circle cx=\"24\" cy=\"24\" r=\"24\" fill=\"url(%23grad1)\"/><text x=\"24\" y=\"30\" text-anchor=\"middle\" fill=\"white\" font-size=\"14\" font-weight=\"600\" font-family=\"system-ui\">CS</text></svg>",
+                messages: [
+                    {type: 'received', text: 'Hola, ¿cómo estás?', time: '10:00 AM'}, // Mensaje recibido
+                    {type: 'sent', text: '¡Hola! Estoy bien, gracias. ¿Y tú?', time: '10:01 AM'}, // Mensaje enviado por nosotros
+                    {type: 'received', text: 'También estoy bien. ¿Qué has estado haciendo últimamente?', time: '10:02 AM'},
+                    {type: 'sent', text: 'He estado trabajando en algunos proyectos interesantes. ¡Te contaré más detalles pronto!', time: '10:03 AM'}
+                ]
+            },
+            
+            // Datos del segundo contacto (Hugo)
+            hugo: {
+                name: "Hugo Lucio",
+                avatar: "HL",
+                status: "En línea",
+                avatarImage: "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><defs><linearGradient id=\"grad2\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" style=\"stop-color:%2310b981\"/><stop offset=\"100%\" style=\"stop-color:%23059669\"/></linearGradient></defs><circle cx=\"24\" cy=\"24\" r=\"24\" fill=\"url(%23grad2)\"/><text x=\"24\" y=\"30\" text-anchor=\"middle\" fill=\"white\" font-size=\"14\" font-weight=\"600\" font-family=\"system-ui\">HL</text></svg>",
+                messages: [
+                    {type: 'received', text: '¿Vienes a la reunión de mañana?', time: 'Ayer'},
+                    {type: 'sent', text: 'Sí, estaré ahí a las 3 PM', time: 'Ayer'},
+                    {type: 'received', text: 'Perfecto, nos vemos entonces', time: 'Ayer'},
+                    {type: 'received', text: '¡No olvides traer los documentos!', time: 'Ayer'}
+                ]
+            },
+            
+            // Datos del tercer contacto (Tony)
+            tony: {
+                name: "Tony Huerta",
+                avatar: "TH",
+                status: "Desconectado",
+                avatarImage: "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><defs><linearGradient id=\"grad3\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" style=\"stop-color:%23f59e0b\"/><stop offset=\"100%\" style=\"stop-color:%23d97706\"/></linearGradient></defs><circle cx=\"24\" cy=\"24\" r=\"24\" fill=\"url(%23grad3)\"/><text x=\"24\" y=\"30\" text-anchor=\"middle\" fill=\"white\" font-size=\"14\" font-weight=\"600\" font-family=\"system-ui\">TH</text></svg>",
+                messages: [
+                    {type: 'sent', text: 'Te envié los documentos que necesitabas', time: 'Mar'},
+                    {type: 'received', text: '¡Gracias por tu ayuda!', time: 'Mar'},
+                    {type: 'sent', text: 'De nada, cualquier cosa me avisas', time: 'Mar'}
+                ]
+            },
+            
+            // Datos del cuarto contacto (Wellington)
+            wellington: {
+                name: "Wellington Álvarez",
+                avatar: "WA",
+                status: "En línea",
+                avatarImage: "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><defs><linearGradient id=\"grad4\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" style=\"stop-color:%23ef4444\"/><stop offset=\"100%\" style=\"stop-color:%23dc2626\"/></linearGradient></defs><circle cx=\"24\" cy=\"24\" r=\"24\" fill=\"url(%23grad4)\"/><text x=\"24\" y=\"30\" text-anchor=\"middle\" fill=\"white\" font-size=\"14\" font-weight=\"600\" font-family=\"system-ui\">WA</text></svg>",
+                messages: [
+                    {type: 'received', text: 'El proyecto está avanzando bien', time: 'Lun'},
+                    {type: 'sent', text: 'Excelente, manténme informado', time: 'Lun'},
+                    {type: 'received', text: 'Claro, te envío el reporte mañana', time: 'Lun'},
+                    {type: 'sent', text: 'Perfecto, gracias por tu trabajo', time: 'Lun'}
+                ]
+            }
+        };
+
+        // Variable que guarda cuál contacto está actualmente seleccionado
+        let currentContact = 'carlos'; // Por defecto empezamos con Carlos seleccionado
+
+        // ============================================
+        // FUNCIÓN PARA ENVIAR MENSAJES
+        // ============================================
+        
+        function sendMessage() {
+            // Obtenemos el texto del input y eliminamos espacios al inicio y final
+            const text = messageInput.value.trim();
+            
+            // Si el texto está vacío, no hacemos nada
+            if (!text) return;
+
+            // Creamos un nuevo elemento div para el mensaje
+            const messageDiv = document.createElement('div');
+            messageDiv.className = 'message sent'; // Le damos la clase para mensajes enviados
+            
+            // Obtenemos la hora actual y la formateamos
+            const now = new Date();
+            const timeString = now.toLocaleTimeString('es-ES', {hour: '2-digit', minute: '2-digit'});
+            
+            // Creamos el HTML del mensaje con su burbuja y timestamp
+            messageDiv.innerHTML = `
+                <div class="message-bubble">
+                    <p>${text}</p>
+                </div>
+                <span class="timestamp">${timeString}</span>
+            `;
+
+            // Añadimos el mensaje al final del contenedor de mensajes
+            messagesContainer.appendChild(messageDiv);
+            
+            // Limpiamos el campo de texto
+            messageInput.value = '';
+            
+            // Hacemos scroll automático al final para ver el nuevo mensaje
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+
+            // ============================================
+            // SIMULAR RESPUESTA AUTOMÁTICA
+            // ============================================
+            
+            // Después de 2 segundos, el contacto responde automáticamente
+            setTimeout(() => {
+                // Array con posibles respuestas automáticas
+                const responses = [
+                    "¡Interesante!",
+                    "Me parece bien",
+                    "¿En serio?",
+                    "Cuéntame más",
+                    "Perfecto",
+                    "¡Genial!",
+                    "Entiendo",
+                    "¿Qué opinas?",
+                    "Muy bien",
+                    "Claro que sí"
+                ];
+                
+                // Seleccionamos una respuesta aleatoria
+                const randomResponse = responses[Math.floor(Math.random() * responses.length)];
+                
+                // Creamos el elemento para la respuesta recibida
+                const responseDiv = document.createElement('div');
+                responseDiv.className = 'message received'; // Clase para mensajes recibidos
+                responseDiv.innerHTML = `
+                    <div class="message-bubble">
+                        <p>${randomResponse}</p>
+                    </div>
+                    <span class="timestamp">${timeString}</span>
+                `;
+                
+                // Añadimos la respuesta al contenedor y hacemos scroll
+                messagesContainer.appendChild(responseDiv);
+                messagesContainer.scrollTop = messagesContainer.scrollHeight;
+            }, 2000); // Esperamos 2000 milisegundos (2 segundos)
+        }
+
+        // ============================================
+        // EVENT LISTENERS (DETECTORES DE EVENTOS)
+        // ============================================
+        
+        // Cuando se hace clic en el botón de enviar
+        sendButton.addEventListener('click', sendMessage);
+
+        // Cuando se presiona Enter en el campo de texto
+        messageInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') { // Si la tecla presionada es Enter
+                sendMessage(); // Llamamos a la función enviar mensaje
+            }
+        });
+
+        // ============================================
+        // FUNCIÓN PARA CAMBIAR ENTRE CONTACTOS
+        // ============================================
+        
+        // Para cada contacto en la lista lateral
+        contactItems.forEach(item => {
+            // Le añadimos un detector de clic
+            item.addEventListener('click', function() {
+                // Removemos la clase 'active' de todos los contactos
+                contactItems.forEach(c => c.classList.remove('active'));
+                
+                // Añadimos la clase 'active' solo al contacto que se clickeó
+                this.classList.add('active');
+                
+                // Obtenemos el ID del contacto desde el atributo data-contact
+                const contactId = this.dataset.contact;
+                currentContact = contactId; // Actualizamos el contacto actual
+                
+                // Obtenemos los datos del contacto seleccionado
+                const contactData = chatData[contactId];
+                
+                // ============================================
+                // ACTUALIZAR LA INFORMACIÓN DEL CHAT HEADER
+                // ============================================
+                
+                // Cambiamos el nombre en el header
+                document.querySelector('.chat-user-name').textContent = contactData.name;
+                // Cambiamos el status (En línea/Desconectado)
+                document.querySelector('.chat-status').textContent = contactData.status;
+                // Actualizamos el avatar del header con la imagen del contacto
+                chatHeaderAvatar.style.backgroundImage = `url('${contactData.avatarImage}')`;
+                
+                // ============================================
+                // CARGAR LOS MENSAJES DEL CONTACTO
+                // ============================================
+                
+                loadMessages(contactId); // Llamamos función para cargar mensajes
+                
+                // ============================================
+                // REMOVER NOTIFICACIÓN DE MENSAJES NO LEÍDOS
+                // ============================================
+                
+                // Buscamos si el contacto tiene un badge de mensajes no leídos
+                const badge = this.querySelector('.unread-badge');
+                if (badge) {
+                    badge.remove(); // Lo eliminamos porque ya vimos los mensajes
+                }
+            });
+        });
+
+        // ============================================
+        // FUNCIÓN PARA CARGAR MENSAJES DE UN CONTACTO
+        // ============================================
+        
+        function loadMessages(contactId) {
+            // Obtenemos los datos del contacto
+            const contact = chatData[contactId];
+            
+            // Limpiamos todos los mensajes anteriores
+            messagesContainer.innerHTML = '';
+            
+            // Para cada mensaje del contacto
+            contact.messages.forEach(msg => {
+                // Creamos un nuevo elemento div para el mensaje
+                const messageDiv = document.createElement('div');
+                messageDiv.className = `message ${msg.type}`; // Clase según si es enviado o recibido
+                messageDiv.innerHTML = `
+                    <div class="message-bubble">
+                        <p>${msg.text}</p>
+                    </div>
+                    <span class="timestamp">${msg.time}</span>
+                `;
+                // Añadimos el mensaje al contenedor
+                messagesContainer.appendChild(messageDiv);
+            });
+            
+            // Hacemos scroll al final para ver los mensajes más recientes
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+        }
+
+        // ============================================
+        // FUNCIÓN DE BÚSQUEDA DE CONTACTOS
+        // ============================================
+        
+        // Cuando alguien escribe en el campo de búsqueda
+        searchBox.addEventListener('input', function() {
+            // Obtenemos el texto de búsqueda en minúsculas
+            const searchTerm = this.value.toLowerCase();
+            
+            // Para cada contacto en la lista
+            contactItems.forEach(item => {
+                // Obtenemos el nombre del contacto en minúsculas
+                const name = item.querySelector('.contact-name').textContent.toLowerCase();
+                
+                // Si el nombre incluye el término de búsqueda
+                if (name.includes(searchTerm)) {
+                    item.style.display = 'flex'; // Mostramos el contacto
+                } else {
+                    item.style.display = 'none'; // Ocultamos el contacto
+                }
+            });
+        });
+
+        // ============================================
+        // INICIALIZACIÓN AL CARGAR LA PÁGINA
+        // ============================================
+        
+        // Cuando la página termina de cargar
+        window.addEventListener('load', () => {
+            // Hacemos scroll automático al final de los mensajes
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+        });
+
+        // ============================================
+        // FUNCIONES ADICIONALES PARA MEJOR UX
+        // ============================================
+        
+        // Función para auto-resize del input (opcional)
+        messageInput.addEventListener('input', function() {
+            // Si el usuario escribe mucho texto, el input puede crecer automáticamente
+            this.style.height = 'auto';
+            this.style.height = Math.min(this.scrollHeight, 100) + 'px';
+        });
+
+        // Función para mostrar cuando el usuario está escribiendo (simulada)
+        let typingTimeout;
+        messageInput.addEventListener('input', function() {
+            // Limpiamos el timeout anterior si existe
+            clearTimeout(typingTimeout);
+            
+            // Podríamos mostrar un indicador de "escribiendo..."
+            // (Esta funcionalidad se puede implementar más adelante)
+            
+            // Después de 3 segundos sin escribir, ocultamos el indicador
+            typingTimeout = setTimeout(() => {
+                // Ocultar indicador de "escribiendo..."
+            }, 3000);
+        });
+
+        // ============================================
+        // FUNCIÓN PARA CAMBIAR STATUS DE CONTACTOS (OPCIONAL)
+        // ============================================
+        
+        // Simulamos que los contactos cambian su status cada cierto tiempo
+        setInterval(() => {
+            // Cada 30 segundos, algunos contactos pueden cambiar su status
+            const statuses = ['En línea', 'Desconectado', 'Ausente'];
+            
+            // Solo si estamos en un chat activo, actualizamos el status
+            if (currentContact && chatData[currentContact]) {
+                const randomStatus = statuses[Math.floor(Math.random() * statuses.length)];
+                
+                // Actualizamos el status en los datos
+                chatData[currentContact].status = randomStatus;
+                
+                // Si el contacto actual está seleccionado, actualizamos la UI
+                const currentStatusElement = document.querySelector('.chat-status');
+                if (currentStatusElement) {
+                    currentStatusElement.textContent = randomStatus;
+                    
+                    // Cambiamos el color según el status
+                    if (randomStatus === 'En línea') {
+                        currentStatusElement.style.color = '#10b981'; // Verde
+                    } else if (randomStatus === 'Ausente') {
+                        currentStatusElement.style.color = '#f59e0b'; // Amarillo
+                    } else {
+                        currentStatusElement.style.color = '#6b7280'; // Gris
+                    }
+                }
+            }
+        }, 30000); // Cada 30 segundos
+
+        // ============================================
+        // GESTIÓN DE NOTIFICACIONES DE NUEVOS MENSAJES
+        // ============================================
+        
+        // Función para agregar badge de mensaje no leído
+        function addUnreadBadge(contactId, count = 1) {
+            // Buscamos el elemento del contacto
+            const contactElement = document.querySelector(`[data-contact="${contactId}"]`);
+            if (contactElement) {
+                // Verificamos si ya tiene un badge
+                let badge = contactElement.querySelector('.unread-badge');
+                
+                if (!badge) {
+                    // Si no tiene badge, creamos uno nuevo
+                    badge = document.createElement('div');
+                    badge.className = 'unread-badge';
+                    contactElement.appendChild(badge);
+                }
+                
+                // Actualizamos el número de mensajes no leídos
+                badge.textContent = count;
+            }
+        }
+
+        // ============================================
+        // FUNCIÓN PARA FORMATEAR TIMESTAMPS
+        // ============================================
+        
+        function formatTimestamp(date) {
+            const now = new Date();
+            const diff = now - date;
+            const minutes = Math.floor(diff / 60000);
+            const hours = Math.floor(diff / 3600000);
+            const days = Math.floor(diff / 86400000);
+            
+            if (minutes < 1) return 'Ahora';
+            if (minutes < 60) return `Hace ${minutes}m`;
+            if (hours < 24) return `Hace ${hours}h`;
+            if (days < 7) return `Hace ${days}d`;
+            
+            return date.toLocaleDateString();
+        }
+
+        // ============================================
+        // DETECCIÓN DE ENLACES EN MENSAJES (OPCIONAL)
+        // ============================================
+        
+        function detectLinks(text) {
+            // Expresión regular para detectar URLs
+            const urlRegex = /(https?:\/\/[^\s]+)/g;
+            return text.replace(urlRegex, '<a href="$1" target="_blank" style="color: #667eea;">$1</a>');
+        }
+
+        // ============================================
+        // SISTEMA DE EMOJIS BÁSICO (OPCIONAL)
+        // ============================================
+        
+        function replaceEmojis(text) {
+            const emojiMap = {
+                ':)': '😊',
+                ':D': '😃',
+                ':(': '😢',
+                ':P': '😛',
+                '<3': '❤️',
+                ':thumbsup:': '👍',
+                ':fire:': '🔥'
+            };
+            
+            let result = text;
+            Object.keys(emojiMap).forEach(emoticon => {
+                result = result.replace(new RegExp(emoticon.replace(/[.*+?^${}()|[\]\\]/g, '\\        // Variable que guarda cuál contact'), 'g'), emojiMap[emoticon]);
+            });
+            
+            return result;
+        }
+
+        console.log('💬 Sistema de mensajes de CesConect inicializado correctamente');
+        console.log('📱 Contactos disponibles:', Object.keys(chatData));
+        console.log('🚀 ¡Listo para chatear!');
+    </script>
+</body>
+</html>

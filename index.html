@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CesConect</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-img">C</div>
+                <h1>CesConect</h1>
+            </div>
+            <ul class="nav-menu">
+                <button>Inicio</button>
+                <button onclick="location.href='Perfil/perfil.html'">Perfil</button>
+                <button onclick="location.href='Mensajes/mensajes.html'">Mensajes</button>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        <!-- Sidebar Izquierda - Trending -->
+        <aside class="left-sidebar">
+            <h2 class="sidebar-title">🔥 Trending</h2>
+            <ul class="trending-list">
+                <li class="trending-item">
+                    <div class="trending-number">#1</div>
+                    <div class="trending-topic">#DesarrolloWeb</div>
+                    <div class="trending-posts">2.4K posts</div>
+                </li>
+                <li class="trending-item">
+                    <div class="trending-number">#2</div>
+                    <div class="trending-topic">#JavaScript</div>
+                    <div class="trending-posts">1.8K posts</div>
+                </li>
+                <li class="trending-item">
+                    <div class="trending-number">#3</div>
+                    <div class="trending-topic">#CesConect</div>
+                    <div class="trending-posts">956 posts</div>
+                </li>
+                <li class="trending-item">
+                    <div class="trending-number">#4</div>
+                    <div class="trending-topic">#UXDesign</div>
+                    <div class="trending-posts">743 posts</div>
+                </li>
+                <li class="trending-item">
+                    <div class="trending-number">#5</div>
+                    <div class="trending-topic">#TecnologÃ­a</div>
+                    <div class="trending-posts">612 posts</div>
+                </li>
+                <li class="trending-item">
+                    <div class="trending-number">#6</div>
+                    <div class="trending-topic">#Programación</div>
+                    <div class="trending-posts">489 posts</div>
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Contenido Central -->
+        <main class="main-content">
+            <section class="post-creation">
+                <div class="user-info">
+                    <div class="profile-avatar" style="position: relative; width: 60px; height: 60px; border-radius: 50%; overflow: hidden; border: 3px solid #eee; box-shadow: 0 2px 8px rgba(0,0,0,0.07);">
+                        <img src="images/perfil.jpg" alt="Foto de perfil de Cesar Saenz" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+                    </div>
+                    <span class="username">@Cesar_Saenz</span>
+                </div>
+                <textarea placeholder="¿Qué estás pensando? Comparte algo interesante..."></textarea>
+                <button>Publicar</button>
+            </section>
+
+            <section class="feed">
+                <div class="post">
+                    <div class="post-header">
+                        <div class="user-avatar">CS</div>
+                        <div>
+                            <h3>@Carlos-de-los-Santos</h3>
+                            <span class="post-time">Hace 2 horas</span>
+                        </div>
+                    </div>
+                    <p>Este es un ejemplo de publicación en el feed. El diseño minimalista ayuda a que el contenido sea el protagonista.</p>
+                    <div class="post-actions">
+                        <button>❤️ 24</button>
+                        <button>💬 8</button>
+                        <button>🔄 3</button>
+                    </div>
+                </div>
+
+                <div class="post">
+                    <div class="post-header">
+                        <div class="user-avatar">HL</div>
+                        <div>
+                            <h3>@Hugo.Lucio</h3>
+                            <span class="post-time">Hace 4 horas</span>
+                        </div>
+                    </div>
+                    <p>Otro ejemplo de publicación en el feed. Los tonos oscuros proporcionan una experiencia visual más relajante para los usuarios.</p>
+                    <div class="post-actions">
+                        <button>❤️ 45</button>
+                        <button>💬 12</button>
+                        <button>🔄 7</button>
+                    </div>
+                </div>
+
+                <div class="post">
+                    <div class="post-header">
+                        <div class="user-avatar">CS</div>
+                        <div>
+                            <h3>@Cesar_Saenz</h3>
+                            <span class="post-time">Hace 6 horas</span>
+                        </div>
+                    </div>
+                    <p>¡Bienvenidos a CesConect! Una plataforma diseñada con un enfoque minimalista y moderno para conectar personas de manera simple y elegante.</p>
+                    <div class="post-actions">
+                        <button>❤️ 67</button>
+                        <button>💬 23</button>
+                        <button>🔄 12</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Sidebar Derecha - Notificaciones -->
+        <aside class="right-sidebar">
+            <h2 class="sidebar-title">🔔 Notificaciones</h2>
+            <ul class="notifications-list">
+                <li class="notification-item unread">
+                    <div class="notification-avatar">JR</div>
+                    <div class="notification-content">
+                        <div class="notification-text">
+                            <strong>Juan Rodríguez</strong> le gustó tu publicación
+                        </div>
+                        <div class="notification-time">Hace 5 min</div>
+                    </div>
+                </li>
+
+                <li class="notification-item unread">
+                    <div class="notification-avatar">ML</div>
+                    <div class="notification-content">
+                        <div class="notification-text">
+                            <strong>María López</strong> comentó tu publicación: "¡Excelente post!"
+                        </div>
+                        <div class="notification-time">Hace 12 min</div>
+                    </div>
+                </li>
+
+                <li class="notification-item">
+                    <div class="notification-avatar">CM</div>
+                    <div class="notification-content">
+                        <div class="notification-text">
+                            <strong>Carlos Mendoza</strong> comenzó a seguirte
+                        </div>
+                        <div class="notification-time">Hace 1 hora</div>
+                    </div>
+                </li>
+
+                <li class="notification-item">
+                    <div class="notification-avatar">AG</div>
+                    <div class="notification-content">
+                        <div class="notification-text">
+                            <strong>Ana García</strong> compartió tu publicación
+                        </div>
+                        <div class="notification-time">Hace 2 horas</div>
+                    </div>
+                </li>
+
+                <li class="notification-item">
+                    <div class="notification-avatar">LD</div>
+                    <div class="notification-content">
+                        <div class="notification-text">
+                            <strong>Luis Díaz</strong> mencionó en un comentario
+                        </div>
+                        <div class="notification-time">Hace 3 horas</div>
+                    </div>
+                </li>
+
+                <li class="notification-item">
+                    <div class="notification-avatar">SF</div>
+                    <div class="notification-content">
+                        <div class="notification-text">
+                            <strong>Sofia Fernández</strong> reaccionó a tu historia
+                        </div>
+                        <div class="notification-time">Hace 5 horas</div>
+                    </div>
+                </li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 CesConect. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
